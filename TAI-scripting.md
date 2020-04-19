@@ -4,6 +4,7 @@ By RealForce
 
 ---
 [additional files](https://github.com/EE-modders/Empire-Earth-toolbox/tree/master/Guides/full%20AI%20TAI%20scripting)
+
 ---
 
 ActionX{TriggerX true(actionX1) false (actionX2)}
