@@ -8,7 +8,7 @@ ___
 
 1. Open EE Studio 2 and select **"Archives (SSA)"**.
 
-![SSA_1.png](Archives%20(SSA)/SSA_1.png)
+![SSA_1.png](images/SSA_1.png)
 
 2. Click on **"Output folder"** to add designation folder where the files will be extracted and also make sure **"decompress"** is checked so the files will be decompressed.
 

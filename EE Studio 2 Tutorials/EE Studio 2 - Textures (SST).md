@@ -20,7 +20,7 @@ First section is about converting single texture file, while second section is a
 
 1. Open EE Studio 2 and select **"Textures (SST)"**. By default, **"SST -> TGA"** function is selected.
 
-![SST_1.png](Textures%20(SST)/SST_1.png)
+![SST_1.png](images/SST_1.png)
 
 2. By default, output location is same place where original file is. By unchecking **"use input location for output"**, different location can be designated by clicking on **"Output Folder"** button.
    
@@ -132,7 +132,7 @@ First section is about converting single texture file, while second section is a
    
    Picture below shows correct order. If order is not good, click **No** and repeat the process with correct order of selecting TGA images.
    
-   ![Picture of the correct order:](Textures%20(SST)/SST_2.png)
+   ![Picture of the correct order:](images/SST_2.png)
 
 4. After process is done, SST image will be created with suffix which needs to be removed from the name.
    Example, **bld_templeofzeus_04t_1-2.sst** will be created after joining and converting these two parts:
