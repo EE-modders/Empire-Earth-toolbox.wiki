@@ -1,6 +1,6 @@
 # EE Studio 2 - Slicer (SST)
 
-by Philla007
+by Philla007 (03/2021)
 
 ---
 
@@ -44,18 +44,18 @@ This amazing tool allows modders to create new Empire Earth backgrounds easily a
 8. In order to use it in the game you need to rename files from custom image to correct name of the image that game uses. Let's use **main menu background** for example.
 
 9. Rename files like this:
-   **RoadRunner_1_1.sst** > **mainmenuback_1_1.sst**
-   **RoadRunner_1_2.sst** > **mainmenuback_1_2.sst**
-   **RoadRunner_1_3.sst** > **mainmenuback_1_3.sst**
-   **RoadRunner_1_4.sst** > **mainmenuback_1_4.sst**
-   **RoadRunner_2_1.sst** > **mainmenuback_2_1.sst**
-   **RoadRunner_2_2.sst** > **mainmenuback_2_2.sst**
-   **RoadRunner_2_3.sst** > **mainmenuback_2_3.sst**
-   **RoadRunner_2_4.sst** > **mainmenuback_2_4.sst**
-   **RoadRunner_3_1.sst** > **mainmenuback_3_1.sst**
-   **RoadRunner_3_2.sst** > **mainmenuback_3_2.sst**
-   **RoadRunner_3_3.sst** > **mainmenuback_3_3.sst**
-   **RoadRunner_3_4.sst** > **mainmenuback_3_4.sst**
+   - **RoadRunner_1_1.sst** > **mainmenuback_1_1.sst**
+   - **RoadRunner_1_2.sst** > **mainmenuback_1_2.sst**
+   - **RoadRunner_1_3.sst** > **mainmenuback_1_3.sst**
+   - **RoadRunner_1_4.sst** > **mainmenuback_1_4.sst**
+   - **RoadRunner_2_1.sst** > **mainmenuback_2_1.sst**
+   - **RoadRunner_2_2.sst** > **mainmenuback_2_2.sst**
+   - **RoadRunner_2_3.sst** > **mainmenuback_2_3.sst**
+   - **RoadRunner_2_4.sst** > **mainmenuback_2_4.sst**
+   - **RoadRunner_3_1.sst** > **mainmenuback_3_1.sst**
+   - **RoadRunner_3_2.sst** > **mainmenuback_3_2.sst**
+   - **RoadRunner_3_3.sst** > **mainmenuback_3_3.sst**
+   - **RoadRunner_3_4.sst** > **mainmenuback_3_4.sst**
 
 10. Put those newly renamed files to **Empire Earth/Data/Textures** folder.
 
@@ -98,18 +98,18 @@ American Civil War image is used again as example.
 12. In order to use it in the game you need to rename files from custom image to correct name of the image that game uses. Let's use **Art of Conquest expansion main menu background** for example.
 
 13. Rename files like this: 
-    **CivilWar_1_1.tga** > **bkg_cyber_ninja__1_1.tga**
-    **CivilWar_1_2.tga** > **bkg_cyber_ninja__1_2.tga**
-    **CivilWar_1_3.tga** > **bkg_cyber_ninja__1_3.tga**
-    **CivilWar_1_4.tga** > **bkg_cyber_ninja__1_4.tga**
-    **CivilWar_2_1.tga** > **bkg_cyber_ninja__2_1.tga**
-    **CivilWar_2_2.tga** > **bkg_cyber_ninja__2_2.tga**
-    **CivilWar_2_3.tga** > **bkg_cyber_ninja__2_3.tga**
-    **CivilWar_2_4.tga** > **bkg_cyber_ninja__2_4.tga**
-    **CivilWar_3_1.tga** > **bkg_cyber_ninja__3_1.tga**
-    **CivilWar_3_2.tga** > **bkg_cyber_ninja__3_2.tga**
-    **CivilWar_3_3.tga** > **bkg_cyber_ninja__3_3.tga**
-    **CivilWar_3_4.tga** > **bkg_cyber_ninja__3_4.tga**
+    - **CivilWar_1_1.tga** > **bkg_cyber_ninja__1_1.tga**
+    - **CivilWar_1_2.tga** > **bkg_cyber_ninja__1_2.tga**
+    - **CivilWar_1_3.tga** > **bkg_cyber_ninja__1_3.tga**
+    - **CivilWar_1_4.tga** > **bkg_cyber_ninja__1_4.tga**
+    - **CivilWar_2_1.tga** > **bkg_cyber_ninja__2_1.tga**
+    - **CivilWar_2_2.tga** > **bkg_cyber_ninja__2_2.tga**
+    - **CivilWar_2_3.tga** > **bkg_cyber_ninja__2_3.tga**
+    - **CivilWar_2_4.tga** > **bkg_cyber_ninja__2_4.tga**
+    - **CivilWar_3_1.tga** > **bkg_cyber_ninja__3_1.tga**
+    - **CivilWar_3_2.tga** > **bkg_cyber_ninja__3_2.tga**
+    - **CivilWar_3_3.tga** > **bkg_cyber_ninja__3_3.tga**
+    - **CivilWar_3_4.tga** > **bkg_cyber_ninja__3_4.tga**
 
 14. Put those newly renamed files to **Empire Earth - Art of Conquest/Data/Textures** folder.
 
