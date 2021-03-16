@@ -10,7 +10,7 @@
 - [EE Strategy Guide](https://github.com/EE-modders/Empire-Earth-toolbox/blob/master/Guides/EE-AOC%20Prima%20Strategy%20Guide.pdf)
   
 ### Modding tutorials
-- **Empire Earth Studio II: [SSA](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Archives-(SSA)) | [SST](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Textures-(SST))**
+- **Empire Earth Studio II: [SSA](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Archives-(SSA)) | [SST](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Textures-(SST) | [Slicer](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Slicer-(SST)))**
 - [Add unit to existing civilization](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Add-unit-to-existing-civilization)
 - [Creating a name for new unit](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Creating-a-name-for-new-unit)
 - [Modding sound effects](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Creating-new-sound-effects)
