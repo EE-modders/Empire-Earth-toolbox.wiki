@@ -15,7 +15,7 @@
 - [Creating a name for new unit](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Creating-a-name-for-new-unit)
 - [Modding sound effects](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Creating-new-sound-effects)
 - [Modding textures](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Creating-new-textures)
-- [Modding 3D models (CEM)](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Model-Editing-Tutorial)
+- **Modding 3D models: [(CEM)](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Empire-Earth-Modification-Tools) | [Texture Baking](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Texture-Baking-in-Blender)**
 - HEX Editing guides ([1](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Hex-editing-guide-1)|[2](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Hex-editing-guide-2)|[3](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Hex-editing-guide-3))
 - [Elevation guide](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Elevation-guide)
 - [Elevation Data Tutorial](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Elevation-Data-Tutorial)
