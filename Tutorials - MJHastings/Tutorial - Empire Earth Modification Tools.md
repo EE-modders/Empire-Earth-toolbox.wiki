@@ -73,8 +73,7 @@ This section explains how to extract the games data using *EESII*.
 This section explains how to prepare *Blender* for *.cem* files and how to import them.
 ### 2.1 - Installing the CEM importer add-on.
 *CEM files are not supported by vanilla Blender, so an import/export add-on must be installed. All credit for the import/export add-on goes to **zocker_160**.*
-- Download the Blender .cem add-on **zip file**. (NOT PUBLISHED YET - contact **zocker_160
-#5285** on discord.)
+- Download the Blender .cem add-on **zip file**. ([download link](https://github.com/EE-modders/CEM-tool/releases) - contact **zocker_160#5285** on Discord if you got questions or problems)
 - Run **Blender**.
 - In **Blender**, select **Edit** < **Preferences** (a **dialog box** will appear) < **Add-ons** < **Install...** (a second **dialog box** will appear.)  
 - In the second **dialog box**, navigate to the location of the **zip file** and select it < select **Install Add-on**.  
