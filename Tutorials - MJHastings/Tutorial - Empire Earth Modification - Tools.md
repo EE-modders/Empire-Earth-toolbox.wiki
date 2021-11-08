@@ -1,12 +1,12 @@
-# Empire Earth Modification Tools Tutorial
+# Empire Earth Modification Tutorial: Tools
 
 ***
 
-Authors: v.1.0 - Matthew Hastings (M-J-Hastings#1986)
-Date: 04/2021
+Authors: v.1.0 - Matthew Hastings (MJHastings#1986)
+
 ***
 
-The intention of this tutorial is to show how to extract game data and import to/export from Blender. This is not a tutorial for how to use Blender. To learn Blender, it is best to watch the many tutorial videos and walkthroughs on the internet.
+This tutorial shows how to extract game data and import to/export from Blender. This is not a tutorial for how to use Blender. To learn Blender, it is best to watch the many tutorial videos and walkthroughs on the internet.
 
 ***
 
@@ -21,6 +21,7 @@ The intention of this tutorial is to show how to extract game data and import to
 ***
 
 ## Software Tools Required
+
 The following is a list of the software tools required to extract and modify Empire Earth models and textures.
 - [Empire Earth Studio II](https://github.com/EE-modders/Empire-Earth-Studio-2/releases) (EESII) - This is used to extract all of the game data and to convert modified texture files back in to a format that Empire Earth can read.  
 - [Blender](https://www.blender.org/) - This is used to make and edit 3D models and to map 2D textures in on to 3D models.  
@@ -70,10 +71,11 @@ This section explains how to extract the games data using *EESII*.
 ***
 
 ## Importing Computer Graphics Metadata files to Blender
+
 This section explains how to prepare *Blender* for *.cem* files and how to import them.
 ### 2.1 - Installing the CEM importer add-on.
 *CEM files are not supported by vanilla Blender, so an import/export add-on must be installed. All credit for the import/export add-on goes to **zocker_160**.*
-- Download the Blender .cem add-on **zip file**. ([download link](https://github.com/EE-modders/CEM-tool/releases) - contact **zocker_160#5285** on Discord if you got questions or problems)
+- Download the Blender .cem add-on **zip file**. ([download](https://github.com/EE-modders/CEM-tool/releases) - contact `zocker_160#5285` on Discord if you got questions or problems)
 - Run **Blender**.
 - In **Blender**, select **Edit** < **Preferences** (a **dialog box** will appear) < **Add-ons** < **Install...** (a second **dialog box** will appear.)  
 - In the second **dialog box**, navigate to the location of the **zip file** and select it < select **Install Add-on**.  
@@ -87,6 +89,7 @@ This section explains how to prepare *Blender* for *.cem* files and how to impor
 ***
 
 ## Exporting from Blender
+
 *Thanks to **zocker_160** and **Philla_007** for taking the time to explain how everything in this section works.*  
 
 - The origin of all parts must be at 0,0,0. To make sure that this is the case, when you are ready to export the model, select **Object Mode** < un-hide all parts < select all parts < **Ctrl-A** (or **Object** < **Apply**) < **All Transformations**.
@@ -104,9 +107,13 @@ An example of a 'model *collection*' name is '**M:bld_settlement_01.cem.LOD 0**'
 - the **L**evel **O**f **D**etail is high (**0**)
 	- lower number = greater detail at a certain distance from the camera.  
 	- 0 is highest detail, 10 is lowest.
+	
 ### 3.3 - Part Collection
+
 An example of a 'part *collection*' name is '**1:Scene Root**', which shows the 'part *collection*' **number : name**.
+
 #### 3.3.1 - General Information
+
 - Static objects normally have only one 'part *collection*'.
 - Moving objects have the same number of 'part *collections*' as there are parts that move independently.
 - The 'part *collection*' can have any name, but it is best to make it descriptive.
@@ -137,6 +144,7 @@ Wheels:
 See the full [Child Model Tutorial]() (WIP)
 
 ### 3.4 - Tag Points
+
 *tag points* are the locations on the model where certain things happen in the game. For example:
 - Impact Point	 - the point where hit effects are shown.
 - Attack Point	 - the point on the object where it is targetted (for example, if the attack point is on the turret of a tank, enemies will shoot at the turret).
@@ -148,6 +156,7 @@ See the full [Child Model Tutorial]() (WIP)
 See the full list of [Tag Points](https://github.com/EE-modders/CEM-tool/wiki/Tag-Points)
 
 # Links to other Tutorials
+
 [Child Model Tutorial]() (WIP)  
 [Texture Mapping for EE]() (WIP)  
 [Animating models for EE]() (WIP)  
