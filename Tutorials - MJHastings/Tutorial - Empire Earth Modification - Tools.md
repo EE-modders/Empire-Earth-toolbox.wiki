@@ -157,7 +157,7 @@ See the full list of [Tag Points](https://github.com/EE-modders/CEM-tool/wiki/Ta
 
 # Links to other Tutorials
 
-[Child Model Tutorial]() (WIP)  
+[Child Model Tutorial](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Empire-Earth-Modification---Child-Parts)
 [Texture Mapping for EE]() (WIP)  
 [Animating models for EE]() (WIP)  
 ... 
