@@ -11,7 +11,7 @@
   
 ### Modding tutorials
 - **Empire Earth Studio II: [SSA](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Archives-(SSA)) | [SST](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Textures-(SST)) | [Slicer](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Slicer-(SST))**
-- **Modding 3D models: [CEM](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Empire-Earth-Modification-Tools) | [Child Models](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Empire-Earth-Modification---Child-Parts) | [Texture Baking](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Texture-Baking-in-Blender)**
+- **Modding 3D models: [Tools](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Empire-Earth-Modification---Tools) | [Child Models](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Empire-Earth-Modification---Child-Parts) | [Texture Baking](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Tutorial---Empire-Earth-Modification---Texture-Baking)**
 - [Add unit to existing civilization](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Add-unit-to-existing-civilization)
 - [Creating a name for new unit](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Creating-a-name-for-new-unit)
 - [Modding sound effects](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Creating-new-sound-effects)
