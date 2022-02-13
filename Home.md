@@ -8,6 +8,7 @@
 - [EE AoC manual](https://github.com/EE-modders/Empire-Earth-toolbox/blob/master/Guides/Empire%20Earth%20manuals/manual_aoc.pdf)
 - [EE hotkeys](https://github.com/EE-modders/Empire-Earth-toolbox/blob/master/Guides/Empire%20Earth%20manuals/ee.hotkeys.pdf)
 - [EE Strategy Guide](https://github.com/EE-modders/Empire-Earth-toolbox/blob/master/Guides/EE-AOC%20Prima%20Strategy%20Guide.pdf)
+- [EE versions](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/Empire-Earth-versions)
   
 ### Modding tutorials
 - **Empire Earth Studio II: [SSA](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Archives-(SSA)) | [SST](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Textures-(SST)) | [Slicer](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/EE-Studio-2---Slicer-(SST))**
