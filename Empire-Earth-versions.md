@@ -1,6 +1,6 @@
 # Empire Earth Versions
 
-## What version should i have ?
+## What version should I have ?
 
 If you don't have any mods:\
 Empire Earth : **2**.00.**3466**\
