@@ -22,6 +22,6 @@ AoC 2.00.2685
 If you are using GOG and have one of these versions or any other than the good versions you will not be able to play with other players online and locally.\
 Try to find another version of the setup or use the community setup.
 
-# Reasons of version change
+## Reasons of version change
 
 Empire Earth is very sensitive to version change : any modifications to Empire Earth or The Art of Conquest .dll files, custom db or models will result in a version change.
