@@ -73,3 +73,10 @@ You will end up with 2 files, Language.dll and Language_original.dll, the first 
 You can go back to the beginning of the list and translate all the tables one by one, you will notice very quickly that some of them don't need to be translated because they are composed of signs or numbers.
 
 ![image](https://user-images.githubusercontent.com/32596278/157146682-b4194d00-8bdd-4bfc-ab6c-3c5d7fc2439e.png)
+
+## Step 5 : Translate the Lobby
+
+Open the Empire Earth directory, go in `Data/WONLobby Resources` the files to translate are :
+* _WONStatus.cfg
+* _LobbyResource.cfg
+* _GameResource.cfg
