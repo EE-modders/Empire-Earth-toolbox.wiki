@@ -18,7 +18,7 @@ To date the game exists in 11 languages:
 * [French](https://storage.empireearth.eu/localized/french/AoC/Language.dll)
 * [German](https://storage.empireearth.eu/localized/german/AoC/Language.dll)
 * [Italian](https://storage.empireearth.eu/localized/italian/AoC/Language.dll)
-* [Korean] (https://storage.empireearth.eu/localized/korean/AoC/Language.dll) (AoC missing, and EE translation is bad)
+* [Korean](https://storage.empireearth.eu/localized/korean/AoC/Language.dll) (AoC missing, and EE translation is bad)
 * [Polish](https://storage.empireearth.eu/localized/polish/AoC/Language.dll) (translation is bad)
 * [Portuguese Brazil](https://storage.empireearth.eu/localized/portuguese_brazil/AoC/Language.dll) (translation is bad)
 * [Russian](https://storage.empireearth.eu/localized/russian/AoC/Language.dll)
