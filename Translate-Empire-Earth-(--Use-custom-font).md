@@ -68,6 +68,9 @@ Once modified, press the green button to apply the change and then make the save
 
 You will end up with 2 files, Language.dll and Language_original.dll, the first is your new translated file and the second is a backup of the original file made by default by the software.  Copy the Language.dll file in the Empire Earth folder and make sure that it is not running, confirm the overwriting of the existing file and launch the game. If the translation appears congratulations, it's working!
 
+![image](https://user-images.githubusercontent.com/32596278/157150618-bbeb9a29-a7ad-4087-995e-c54e08010c99.png)
+
+
 You can go back to the beginning of the list and translate all the tables one by one, you will notice very quickly that some of them don't need to be translated because they are composed of signs or numbers.
 
 ![image](https://user-images.githubusercontent.com/32596278/157146682-b4194d00-8bdd-4bfc-ab6c-3c5d7fc2439e.png)
