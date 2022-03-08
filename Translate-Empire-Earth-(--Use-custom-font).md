@@ -1,7 +1,8 @@
 # Translate Empire Earth
 You might want to translate the game into a new language, if so here are some tips to help you do that.
 
-Translating the game may for some mean translating it entirely which would include text, voices and campaigns. This tutorial will only focus on the translation of the game text and also on how to modify the font used by Empire Earth.
+Translating the game may for some mean translating it entirely which would include text, voices and campaigns.\
+This tutorial will **only focus on the translation of the game text** and also on **how to modify the font** used by Empire Earth.
 
 ## Step 1 : Download Resource Hacker
 
@@ -10,7 +11,24 @@ This will be the tool we will use to translate Empire Earth by modifying the tex
 
 ## Step 2 : Setup the required files
 
-Nothing very difficult, download this file and place it on your desktop. Then open resource hacker, click on open and select the file.\
+To date the game exists in 11 languages:
+* [Chinese](https://storage.empireearth.eu/localized/chinese/AoC/Language.dll)
+* [Chinese Traditional](https://storage.empireearth.eu/localized/chinese_traditional/AoC/Language.dll)
+* [English](https://storage.empireearth.eu/localized/english/AoC/Language.dll)
+* [French](https://storage.empireearth.eu/localized/french/AoC/Language.dll)
+* [German](https://storage.empireearth.eu/localized/german/AoC/Language.dll)
+* [Italian](https://storage.empireearth.eu/localized/italian/AoC/Language.dll)
+* [Korean] (https://storage.empireearth.eu/localized/korean/AoC/Language.dll) (AoC missing, and EE translation is bad)
+* [Polish](https://storage.empireearth.eu/localized/polish/AoC/Language.dll) (translation is bad)
+* [Portuguese Brazil](https://storage.empireearth.eu/localized/portuguese_brazil/AoC/Language.dll) (translation is bad)
+* [Russian](https://storage.empireearth.eu/localized/russian/AoC/Language.dll)
+* [Spanish](https://storage.empireearth.eu/localized/spanish/AoC/Language.dll)
+
+Select the original language you are most comfortable with from which you will create your new translation.\
+If you want to improve an existing translation, if it is a minor change you can use the original language but if many changes are needed it is recommended to start from the beginning using another original language.
+
+One the file downloaded, place it on your desktop. Then open resource hacker, click on open and select the file.\
+![image](https://user-images.githubusercontent.com/32596278/157149510-f28312bd-4e49-4e6d-8c6b-41ee34424125.png)\
 Once this is done you should have an interface that looks like this
 
 ![RH Lang dll open](https://user-images.githubusercontent.com/32596278/157145029-0947fb24-832e-4e84-8240-5fb8de9fc5d5.jpg)
