@@ -48,7 +48,7 @@
 ### File format specifications
 
 #### SSA
-- v1.0 (TODO) 
+- [v1.0](https://github.com/EE-modders/Empire-Earth-toolbox/wiki/SSA-v1.0) 
 
 #### SST
 - v1.0 (TODO)
